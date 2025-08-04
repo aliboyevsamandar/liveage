@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Live Age</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body
+    class="bg-gradient-to-br from-purple-900 via-blue-900 to-black text-white flex flex-col items-center justify-center min-h-screen p-4 font-sans"
+  >
+    <h1
+      class="text-3xl sm:text-4xl uppercase md:text-6xl font-bold mb-6 text-center animate-pulse"
+    >
+      <i class="fa-solid fa-hourglass-half"></i>
+      SAMAndar aliboyev
+    </h1>
+
+    <div
+      id="result"
+      class="w-full max-w-2xl bg-white/10 backdrop-blur-lg rounded-2xl p-4 sm:p-6 shadow-xl text-center break-words"
+    >
+      <p class="text-lg sm:text-xl md:text-2xl font-semibold mb-2">
+        My current age:
+      </p>
+      <p
+        id="mainAge"
+        class="fixed-width text-lg sm:text-xl md:text-3xl font-mono"
+      ></p>
+      <p
+        id="subAge"
+        class="fixed-width text-sm sm:text-lg font-mono text-purple-300 mt-2"
+      ></p>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
